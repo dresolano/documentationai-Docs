@@ -4,6 +4,29 @@ description: >-
   Track what's new in NoSavvy — features, improvements, and fixes with every
   release.
 ---
+<Update label="August 8, 2026" description="Version 1.5.0">
+  **Features**
+
+  - Native form engine — pre-visit confirmation, crew checklist, and post-job feedback forms can now render as NoSavvy-native forms with dynamic interactions: reschedule fields appear instantly, forms lock after submission, and double-submits are prevented. Platform admins can toggle each form type between native and Fluent Forms. See [Pre-Visit Confirmation Forms](/forms/pre-visit-confirmation) and [Post-Job Feedback Forms](/forms/post-job-feedback).
+  - Form Engine switcher on the Form Settings page — admins can enable native forms per type or in bulk, with status badges showing the active engine for each form.
+
+  **Improvements**
+
+  - Login page no longer reloads on errors — inline messages appear instantly with a "Signing in…" loading state.
+  - All app pages now have proper page titles and consistent branding (favicon and sidebar logo) independent of the WordPress theme.
+  - Expired or invalid form links now show a branded, styled error page instead of a raw unstyled message.
+  - Profile avatar upload size limit increased from 2 MB to 5 MB. See [Managing User Accounts](/settings/user-accounts).
+  - Form Settings page now saves with instant feedback and no page reload.
+
+  **Fixes**
+
+  - Schedule board drag-and-drop errors now display the actual server message instead of a generic "Network error." See [Using the Schedule Board](/jobs/schedule-board).
+  - Job detail actions (mark completed, archive, flag issue, delete) now show real error messages on failure instead of failing silently. See [Viewing Job Details](/jobs/job-details).
+  - Deleting a client now shows an error message and re-enables the delete button if the request fails.
+  - Password strength check on signup and password changes on the profile page now handle network failures gracefully.
+  - Company switcher error messages are now more accurate when a switch fails.
+</Update>
+
 <Update label="July 27, 2026" description="Version 1.4.0">
   **Features**
 
