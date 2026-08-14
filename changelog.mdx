@@ -4,6 +4,31 @@ description: >-
   Track what's new in NoSavvy — features, improvements, and fixes with every
   release.
 ---
+<Update label="August 14, 2026" description="Version 1.9.80">
+  **Features**
+
+  - Native form engine now auto-enables on upgrade — all public forms (pre-visit confirmation, crew checklist, and post-job feedback) switch to NoSavvy Native automatically after updating. No manual toggle needed. See [Pre-Visit Confirmation Forms](/forms/pre-visit-confirmation) and [Post-Job Feedback Forms](/forms/post-job-feedback).
+
+  **Improvements**
+
+  - Reports dashboard redesigned with a responsive KPI layout — changing the date range now updates charts without a page reload. See [Understanding the Reports Dashboard](/reports/dashboard).
+  - Job detail page now shows all form links in a single "Form Links" card visible to every user, replacing the role-gated split layout. See [Viewing Job Details](/jobs/job-details).
+  - Client name on job detail is now always clickable, linking directly to the client profile. See [Viewing Job Details](/jobs/job-details).
+  - Client list and detail pages now use standard WordPress theme headers and footers for more consistent rendering.
+  - Job status actions and note saves are more reliable, with clearer error messages when something goes wrong. See [Viewing Job Details](/jobs/job-details).
+  - Role assignment is simpler — only owners can assign the owner role; all other role assignments are unrestricted. See [User Roles and Permissions](/getting-started/roles-permissions).
+
+  **Removed**
+
+  - "Flag Issue" button removed from the job detail page — you can no longer manually flag a job. Existing flags still show "Resolve Issue." See [Viewing Job Details](/jobs/job-details).
+  - Form Engine switcher removed from Form Settings — the native engine is now the only option. The `PATCH /form-engine` API endpoint returns 410 Gone.
+  - "Client account type" filter removed from the reports dashboard — reports always show all client types combined. See [Understanding the Reports Dashboard](/reports/dashboard).
+
+  **Fixes**
+
+  - Login page now reflects the WordPress Site Icon and Custom Logo — changes to these settings appear on the NoSavvy login screen instead of a fixed asset.
+</Update>
+
 <Update label="August 14, 2026" description="Version 1.9.78">
   **Improvements**
 
