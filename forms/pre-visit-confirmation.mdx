@@ -65,7 +65,23 @@ For more ways to send and manage form links, see [Sharing Forms](/forms/sharing-
 
 <Callout kind="info">
 
-When a client confirms their appointment, the job status updates to **Ready** automatically. If they request a reschedule, the job is flagged with an issue and the owner is notified by email.
+When a client confirms their appointment, the job status updates to **Ready** automatically — but only if the **Confirm Scheduled Service Time** field is enabled in your form settings. If that field is turned off, the job stays in Scheduled after the form is submitted. If a client requests a reschedule, the job is flagged with an issue and the owner is notified by email.
+
+</Callout>
+
+<Callout kind="info">
+
+**One submission per job**
+
+Each form can only be submitted once per job. If a client tries to submit the same form again — whether from a bookmarked link, a page refresh, or a rapid double-click — the duplicate is rejected. This prevents duplicate activity log entries and repeated email notifications.
+
+</Callout>
+
+<Callout kind="info">
+
+**Required fields are enforced**
+
+If a field is enabled in your form settings, the client must fill it in before they can submit. For example, if Confirm Scheduled Service Time is on, the client must confirm or request a reschedule. If Service Rating is on, the client must select a rating. Submissions with missing required fields are rejected with a clear error message.
 
 </Callout>
 
