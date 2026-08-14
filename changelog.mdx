@@ -4,6 +4,31 @@ description: >-
   Track what's new in NoSavvy — features, improvements, and fixes with every
   release.
 ---
+<Update label="August 14, 2026" description="Version 1.9.78">
+  **Improvements**
+
+  - Server-side validation on native forms — incomplete submissions are now rejected with clear error messages before they're saved. See [Pre-Visit Confirmation Forms](/forms/pre-visit-confirmation) and [Post-Job Feedback Forms](/forms/post-job-feedback).
+  - Double-submit protection on all public forms — once a client clicks Submit, further clicks are ignored until the submission succeeds or fails. See [Pre-Visit Confirmation Forms](/forms/pre-visit-confirmation) and [Post-Job Feedback Forms](/forms/post-job-feedback).
+  - Completed and archived jobs are now fully locked from being moved — both on the schedule board and via the API. See [Using the Schedule Board](/jobs/schedule-board).
+  - After switching a form type to the native engine, legacy Fluent Forms submissions for that type are automatically blocked — no duplicates from cached pages or old email links.
+  - Job dates and times are now standardized when saved, preventing future format mismatches across the schedule, jobs list, and reports.
+
+  **Fixes**
+
+  - Client names showing blank, "Unknown Client," or "Hello World" in activity logs and job details — now always displays the correct name. See [Viewing Job Details](/jobs/job-details).
+  - Job detail modal breaking for clients with apostrophes or quotes in their name — schedule cards now open correctly for every client. See [Using the Schedule Board](/jobs/schedule-board).
+  - Job cards disappearing or leaving ghost cards during drag-and-drop saves — cards stay visible until the move is confirmed. See [Drag-and-Drop Scheduling](/jobs/drag-drop-scheduling).
+  - Tech users seeing jobs on the schedule board but not in their assigned jobs list (or vice versa) — both views now show the same jobs. See [My Assigned Jobs](/jobs/my-assigned-jobs) and [Using the Schedule Board](/jobs/schedule-board).
+  - Phantom "Rescheduled" or "Time changed" activity log entries when nothing actually changed — activity history is now accurate.
+  - Older jobs missing from the home dashboard's "jobs today" count or appearing out of order — the dashboard now matches the schedule.
+  - Reports feedback chart bucketing feedback by submission date instead of the job's service date — reports now reflect when work was actually done. See [Understanding the Reports Dashboard](/reports/dashboard).
+  - Completed or archived job cards appearing as draggable on the schedule board — they now show as locked from the first load. See [Using the Schedule Board](/jobs/schedule-board).
+  - Pre-visit form submissions auto-advancing job status to "Ready" even when no time-confirmation question was shown to the client — status now respects the form's configuration. See [Pre-Visit Confirmation Forms](/forms/pre-visit-confirmation).
+  - Schedule board page rendering with stray theme elements around it — the board now displays cleanly within the app. See [Using the Schedule Board](/jobs/schedule-board).
+  - Dragging a job to the unassigned queue keeping the old date instead of the board's current date — jobs now adopt the date being viewed. See [Using the Schedule Board](/jobs/schedule-board).
+  - Clicking a job card mid-drag accidentally opening the job detail modal — dragging and clicking are now fully separate interactions. See [Drag-and-Drop Scheduling](/jobs/drag-drop-scheduling).
+</Update>
+
 <Update label="August 8, 2026" description="Version 1.5.0">
   **Features**
 
